@@ -2,20 +2,24 @@
 <h3 align="center">B.Tech Student | Artificial Intelligence & Machine Learning</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=2E9EF7&center=true&vCenter=true&width=500&lines=Aspiring+AI%2FML+Engineer;Learning+Machine+Learning+%26+Deep+Learning;Building+Cool+Projects+with+Python;Always+Exploring+New+Tech!" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=2E9EF7&center=true&vCenter=true&width=500&lines=Aspiring+AI%2FML+Engineer;Learning+Machine+Learning+%26+Deep+Learning;Exploring+AI+and+Building+Projects;Always+Exploring+New+Tech!" alt="Typing SVG" />
 </p>
 
 ---
 
-### 🚀 About Me
+## 🚀 About Me
 
-- 🎓 Currently pursuing **B.Tech in Artificial Intelligence & Machine Learning**
-- 💻 Passionate about **Machine Learning, Deep Learning, and Data Science**
-- 🌱 Currently learning: *(add what you're learning, e.g. Deep Learning, NLP, MLOps)*
-- 🔭 Working on: *(add your current project)*
-- 🤝 Open to collaborating on: *(e.g. AI/ML projects, open source, hackathons)*
-- 📫 Reach me at: *(your email)*
-- ⚡ Fun fact: *(add something fun about you)*
+- 🎓 Pursuing B.Tech in Artificial Intelligence & Machine Learning.
+- 🤖 Interested in Artificial Intelligence, Machine Learning and Deep Learning.
+- 🐍 Learning and practising Python and C++.
+- 🧠 Exploring NLP, Computer Vision and Generative AI.
+- ☁️ Learning AWS, Docker, Kubernetes and DevOps.
+- 📊 Exploring Big Data Analytics and Database Management.
+- 🌱 Currently strengthening my programming and practical development skills.
+- 🏆 Interested in participating in hackathons and technical competitions.
+- 🎯 My goal is to become an industry-ready AI/ML Engineer.
+
+
 
 ---
 
@@ -48,25 +52,32 @@
 
 ---
 
-### 🏆 Featured Projects
+## 🌱 What I'm Working Towards
 
-- **[Project Name](https://github.com/dalavisayali59-hue/project-repo)** — One-line description of what it does and the tech used.
-- **[Project Name](https://github.com/dalavisayali59-hue/project-repo)** — One-line description of what it does and the tech used.
-- **[Project Name](https://github.com/dalavisayali59-hue/project-repo)** — One-line description of what it does and the tech used.
+- Building my first practical AI/ML projects.
+- Developing applications using Python.
+- Exploring real-world applications of Machine Learning.
+- Improving my development skills through GitHub.
+
+## 🎯 Current Goals
+
+- Complete two meaningful AI/ML projects.
+- Participate in technical hackathons.
+- Improve my problem-solving skills.
+- Build a professional developer portfolio.
+
+
 
 ---
 
 ### 🌐 Connect with Me
 
-<p align="left">
-  <a href="https://linkedin.com/in/sayali-dalavi" target="blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="mailto:dalavisayali59@gmail.com" target="blank">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  
-</p>
+
+- 💼 LinkedIn: [Connect with me](https://www.linkedin.com/in/sayali-dalavi-1b4429363)
+- 💻 GitHub: [Explore my repositories](https://github.com/dalavisayali59-hue)
+
+
+
 
 ---
 
